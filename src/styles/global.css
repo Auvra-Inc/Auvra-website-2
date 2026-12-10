@@ -1551,3 +1551,11 @@ html { overflow-x: clip; }
     .tale__cap { max-width: 30ch; font-size: clamp(26px, 2.6vw, 40px); }
   }
 }
+
+/* Images inside blog posts */
+.post__body .post-figure { margin: 28px 0; border-radius: 24px; overflow: hidden; }
+.post__body .post-figure--narrow { max-width: 420px; }
+.post__body .post-figure img, .post__body .post-gallery img { display: block; width: 100%; height: auto; }
+.post__body .post-gallery { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 28px 0; }
+.post__body .post-gallery figure { border-radius: 20px; overflow: hidden; }
+@media (max-width: 560px) { .post__body .post-gallery { grid-template-columns: 1fr; } }
