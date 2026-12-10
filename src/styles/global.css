@@ -1556,6 +1556,33 @@ html { overflow-x: clip; }
 .post__body .post-figure { margin: 28px 0; border-radius: 24px; overflow: hidden; }
 .post__body .post-figure--narrow { max-width: 420px; }
 .post__body .post-figure img, .post__body .post-gallery img { display: block; width: 100%; height: auto; }
-.post__body .post-gallery { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 28px 0; }
+.post__body .post-gallery { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 32px 0; max-width: 600px; }
 .post__body .post-gallery figure { border-radius: 20px; overflow: hidden; }
 @media (max-width: 560px) { .post__body .post-gallery { grid-template-columns: 1fr; } }
+
+/* Blog typography: smaller, lighter, calmer reading (all posts and the blog index) */
+.post .page-hero .post__title.h2 { font-size: clamp(28px, 3.4vw, 44px); font-weight: 500; line-height: 1.06; letter-spacing: -.02em !important; max-width: 26ch; }
+.post .page-hero .lead { font-size: clamp(16px, 1.3vw, 18px); line-height: 1.55; margin-top: 16px; max-width: 58ch; }
+.post .post__meta { font-size: 13px; }
+.post__body.prose { font-size: 16px; line-height: 1.75; font-weight: 400; color: #3F3A35; max-width: 700px; }
+.post__body.prose p, .post__body.prose ul, .post__body.prose ol { margin-bottom: 16px; }
+.post__body.prose h2 { font-size: clamp(21px, 2vw, 24px); font-weight: 500; letter-spacing: -.015em; line-height: 1.2; margin: 48px 0 14px; }
+.post__body.prose h3 { font-size: 18px; font-weight: 500; letter-spacing: -.01em; margin: 32px 0 8px; }
+.post__body.prose strong, .post__body.prose b { font-weight: 600; }
+.post__body.prose em strong, .post__body.prose strong em { font-weight: 500; }
+.post__body .post-signoff { font-size: 18px; font-weight: 500; color: var(--carbon); margin-top: 8px; }
+.post__body .post-cta { display: inline-flex; align-items: center; height: 46px; padding: 0 22px; border-radius: 999px; background: #191717; color: #fff !important; font-size: 15px; font-weight: 500; text-decoration: none; }
+.post__body .post-cta:hover { background: #2A2727; }
+.post .post__share { max-width: 700px; font-size: 14px; }
+.post .post__share > span:first-child { font-weight: 500; }
+main:has(.blog) .page-hero .h2 { font-size: clamp(32px, 4.2vw, 54px); font-weight: 500; line-height: 1; }
+.blog .post-card__title, .post__related .post-card__title { font-size: 20px; font-weight: 500; line-height: 1.2; }
+.blog .post-card--featured .post-card__title, .post__related .post-card--featured .post-card__title { font-size: clamp(22px, 2.3vw, 30px); }
+.post-card__sum { font-size: 15px; line-height: 1.55; }
+.post-cat { font-weight: 500; }
+.blog__latest { font-size: 20px; font-weight: 500; }
+@media (max-width: 767px) {
+  .post .page-hero .post__title.h2 { font-size: 27px; line-height: 1.1; }
+  .post__body.prose { font-size: 15.5px; }
+  .post__body.prose h2 { font-size: 20px; }
+}
